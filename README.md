@@ -69,4 +69,14 @@ If the report requests data-source credentials or refresh paths, inspect the Pow
 ## Portfolio focus
 
 **Skills demonstrated:** analytical requirements interpretation, data modeling, DAX measure development, customer segmentation, cohort analysis, KPI design, and BI report presentation.
+## Dashboard Screenshots
+
+### 1. Traffic & Registrations
+![Traffic & Registrations](screenshots/01_traffic_registrations.png)
+
+### 2. Cashback & Bonus Analytics
+![Cashback & Bonus Analytics](screenshots/02_cashback.png)
+
+### 3. Customer Retention & Purchase Activity
+![Customer Retention & Purchase Activity](screenshots/03_customer_retention.png)
 
