@@ -69,6 +69,39 @@ If the report requests data-source credentials or refresh paths, inspect the Pow
 ## Portfolio focus
 
 **Skills demonstrated:** analytical requirements interpretation, data modeling, DAX measure development, customer segmentation, cohort analysis, KPI design, and BI report presentation.
+
+## Project Background & Data Confidentiality
+
+This Power BI dashboard is based on a **real-world business analytics project** developed as part of my professional work.
+
+The project focuses on analyzing retail customer behavior, loyalty program performance, cashback transactions, sales activity, and customer retention.
+
+### Data Confidentiality
+
+**For confidentiality and data protection purposes, the publicly available version uses synthetically generated data rather than actual business or customer records.**
+
+The synthetic dataset was designed to represent realistic business scenarios and demonstrate the analytical model, DAX calculations, interactive dashboards, and reporting functionality.
+
+The published Power BI report demonstrates the analytical approach and technical implementation of the project without disclosing confidential business information.
+
+### Key Areas of Implementation
+
+- **Data Preparation:** Data cleaning, transformation, and processing using Power Query.
+- **Data Modeling:** Building relationships between fact and dimension tables in Power BI.
+- **DAX Development:** Creating measures, calculated columns, and business KPIs.
+- **Customer Retention Analysis:** Implementing cohort-based retention analysis with 7, 14, 30, 60, and 90-day retention windows.
+- **Loyalty Program Analytics:** Analyzing cashback accruals, redemptions, and expirations.
+- **Sales Analytics:** Monitoring purchases, revenue, average order value, and product returns.
+- **Data Visualization:** Developing interactive dashboards with dynamic filters and KPI cards.
+
+### Important Note
+
+> All figures, business metrics, and analytical results displayed in this public version are illustrative and should not be interpreted as actual company performance.
+
+**Project Type:** Real-world BI project  
+**Public Dataset:** Synthetic data  
+**Tools:** Power BI, DAX, Power Query, Python
+
 ## Dashboard Screenshots
 
 ### 1. Traffic & Registrations
